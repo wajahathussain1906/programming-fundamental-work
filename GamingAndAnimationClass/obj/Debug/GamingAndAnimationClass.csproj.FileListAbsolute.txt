@@ -1,0 +1,11 @@
+F:\oop lab\project.opp\WindowsFormsApp1\GamingAndAnimationClass\bin\Debug\GamingAndAnimationClass.exe.config
+F:\oop lab\project.opp\WindowsFormsApp1\GamingAndAnimationClass\bin\Debug\GamingAndAnimationClass.exe
+F:\oop lab\project.opp\WindowsFormsApp1\GamingAndAnimationClass\bin\Debug\GamingAndAnimationClass.pdb
+F:\oop lab\project.opp\WindowsFormsApp1\GamingAndAnimationClass\obj\Debug\GamingAndAnimationClass.csproj.AssemblyReference.cache
+F:\oop lab\project.opp\WindowsFormsApp1\GamingAndAnimationClass\obj\Debug\GamingAndAnimationClass.Form1.resources
+F:\oop lab\project.opp\WindowsFormsApp1\GamingAndAnimationClass\obj\Debug\GamingAndAnimationClass.Properties.Resources.resources
+F:\oop lab\project.opp\WindowsFormsApp1\GamingAndAnimationClass\obj\Debug\GamingAndAnimationClass.csproj.GenerateResource.cache
+F:\oop lab\project.opp\WindowsFormsApp1\GamingAndAnimationClass\obj\Debug\GamingAndAnimationClass.csproj.CoreCompileInputs.cache
+F:\oop lab\project.opp\WindowsFormsApp1\GamingAndAnimationClass\obj\Debug\GamingAn.DEF2988E.Up2Date
+F:\oop lab\project.opp\WindowsFormsApp1\GamingAndAnimationClass\obj\Debug\GamingAndAnimationClass.exe
+F:\oop lab\project.opp\WindowsFormsApp1\GamingAndAnimationClass\obj\Debug\GamingAndAnimationClass.pdb
